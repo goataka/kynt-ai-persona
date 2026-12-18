@@ -23,6 +23,9 @@
 |---|---|
 | [docs/charter.md](docs/charter.md) | 整理：目的、原則、やること・やらないこと |
 | [docs/feedback-operation.md](docs/feedback-operation.md) | フィードバックの運用：選び方、記録の形、伝え方 |
+| [docs/verification-playbook.md](docs/verification-playbook.md) | 定期検証の手引き：会社マトリクス、重複回避の台帳、検証手順、指示テンプレート、投稿ルール |
+| [docs/business-scenarios.md](docs/business-scenarios.md) | 業務シナリオ集：共通シナリオと会社別シナリオ（目的、登場人物、流れ、判断、影響） |
+| [docs/business-calendar.md](docs/business-calendar.md) | 業務カレンダー：日次・週次・月次・年次の業務と、会社ごとの繁忙・特有の行事 |
 | [personas/index.md](personas/index.md) | ペルソナ一覧とカバー範囲の表 |
 | [personas/phase-roles.md](personas/phase-roles.md) | 選定・導入・運用の段階ごとの役割と、会社ごとの担当者 |
 | [personas/](personas/) | 会社ごとのペルソナ定義（7社・30名） |
