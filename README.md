@@ -28,7 +28,7 @@
 | [docs/business-calendar.md](docs/business-calendar.md) | 業務カレンダー：日次・週次・月次・年次の業務と、会社ごとの繁忙・特有の行事 |
 | [personas/index.md](personas/index.md) | ペルソナ一覧とカバー範囲の表 |
 | [personas/phase-roles.md](personas/phase-roles.md) | 選定・導入・運用の段階ごとの役割と、会社ごとの担当者 |
-| [personas/](personas/) | 会社ごとのペルソナ定義（7社・30名） |
+| [personas/](personas/) | 会社ごとのフォルダ（7社＋外部の役割、各社の特徴とペルソナ個別ファイル） |
 | [feedback/template.md](feedback/template.md) | フィードバック記録のひな形 |
 | `feedback/` | 実施したフィードバックの記録（日付ごと） |
 
@@ -36,13 +36,13 @@
 
 | 会社 | 業種 | 規模 | 主な勤務形態 |
 |---|---|---|---|
-| [あおば精密工業](personas/aoba-seimitsu.md) | 製造業 | 86名 | 工場シフト・交替制、パート |
-| [ネクストリンク](personas/nextlink.md) | IT・SaaS | 48名 | フレックス、リモート、裁量労働 |
-| [まちかどフーズ](personas/machikado-foods.md) | 飲食・小売（多店舗） | 340名 | 店舗シフト、アルバイト、深夜 |
-| [さくらケアグループ](personas/sakura-care.md) | 介護・医療 | 185名 | 夜勤、変形労働、非常勤 |
-| [みらい物流建設](personas/mirai-logistics.md) | 運送・建設 | 150名 | 現場直行、運転業務、日給月給 |
-| [税理士法人ひかり](personas/hikari-tax.md) | 士業・専門サービス | 24名 | 通常勤務、繁忙期残業、兼任総務 |
-| [グローバル商事ビジネスサービス](personas/global-shoji-bs.md) | 大企業の子会社 | 920名 | 多拠点、労働組合、監査対応 |
+| [あおば精密工業](personas/aoba-seimitsu/README.md) | 製造業 | 86名 | 工場シフト・交替制、パート |
+| [ネクストリンク](personas/nextlink/README.md) | IT・SaaS | 48名 | フレックス、リモート、裁量労働 |
+| [まちかどフーズ](personas/machikado-foods/README.md) | 飲食・小売（多店舗） | 340名 | 店舗シフト、アルバイト、深夜 |
+| [さくらケアグループ](personas/sakura-care/README.md) | 介護・医療 | 185名 | 夜勤、変形労働、非常勤 |
+| [みらい物流建設](personas/mirai-logistics/README.md) | 運送・建設 | 150名 | 現場直行、運転業務、日給月給 |
+| [税理士法人ひかり](personas/hikari-tax/README.md) | 士業・専門サービス | 24名 | 通常勤務、繁忙期残業、兼任総務 |
+| [グローバル商事ビジネスサービス](personas/global-shoji-bs/README.md) | 大企業の子会社 | 920名 | 多拠点、労働組合、監査対応 |
 
 会社名・氏名はすべて架空です。実在の会社・個人とは関係ありません。
 
