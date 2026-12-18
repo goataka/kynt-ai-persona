@@ -24,7 +24,8 @@
 | [docs/charter.md](docs/charter.md) | 整理：目的、原則、やること・やらないこと |
 | [docs/feedback-operation.md](docs/feedback-operation.md) | フィードバックの運用：選び方、記録の形、伝え方 |
 | [personas/index.md](personas/index.md) | ペルソナ一覧とカバー範囲の表 |
-| [personas/](personas/) | 会社ごとのペルソナ定義（7社・28名） |
+| [personas/phase-roles.md](personas/phase-roles.md) | 選定・導入・運用の段階ごとの役割と、会社ごとの担当者 |
+| [personas/](personas/) | 会社ごとのペルソナ定義（7社・30名） |
 | [feedback/template.md](feedback/template.md) | フィードバック記録のひな形 |
 | `feedback/` | 実施したフィードバックの記録（日付ごと） |
 
