@@ -29,6 +29,9 @@
 
 ## フィードバック記録
 
-- [2026-12-18-0.3.0-machikado-foods.md](../../feedback/2026-12-18-0.3.0-machikado-foods.md)
+- [2026-12-18-0.3.0-machikado-foods.md](feedback/2026-12-18-0.3.0-machikado-foods.md)
 
 検証とフィードバックは会社ごとに分ける。進め方は [定期検証の手引き](../../docs/verification-playbook.md) を参照する。
+
+- RFPと比較：[rfp.md](rfp.md)
+- フィードバック記録：[feedback/](feedback/)
