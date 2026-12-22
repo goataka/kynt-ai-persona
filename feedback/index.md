@@ -26,5 +26,9 @@
 | 2026-12-22 | 0.4.0 | さくらケアグループ（185名） | [2026-12-22-0.4.0-sakura-care.md](../personas/sakura-care/feedback/2026-12-22-0.4.0-sakura-care.md) |
 | 2026-12-22 | 0.4.0 | みらい物流建設（150名） | [2026-12-22-0.4.0-mirai-logistics.md](../personas/mirai-logistics/feedback/2026-12-22-0.4.0-mirai-logistics.md) |
 | 2026-12-22 | 0.4.0 | グローバル商事ビジネスサービス（920名） | [2026-12-22-0.4.0-global-shoji-bs.md](../personas/global-shoji-bs/feedback/2026-12-22-0.4.0-global-shoji-bs.md) |
+| 2026-12-22 | 0.4.0 | 外部Red-Teaming（敵対的検証） | [2026-12-22-0.4.0-p-x8.md](../personas/external/feedback/2026-12-22-0.4.0-p-x8.md) |
+| 2026-12-22 | 0.4.0 | 外部監査（統制） | [2026-12-22-0.4.0-p-x9.md](../personas/external/feedback/2026-12-22-0.4.0-p-x9.md) |
+| 2026-12-22 | 0.4.0 | グッドデザイン賞の審査 | [2026-12-22-0.4.0-p-x10.md](../personas/external/feedback/2026-12-22-0.4.0-p-x10.md) |
+| 2026-12-22 | 0.4.0 | 製品比較サイトのチェック | [2026-12-22-0.4.0-p-x11.md](../personas/external/feedback/2026-12-22-0.4.0-p-x11.md) |
 
 進め方は [../docs/verification-playbook.md](../docs/verification-playbook.md)、業務の流れは [../docs/business-scenarios.md](../docs/business-scenarios.md)、暦のリズムは [../docs/business-calendar.md](../docs/business-calendar.md) を参照する。
